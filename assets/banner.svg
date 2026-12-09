@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="prompt-forge: turn a rough request into a complete prompt">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="1280" height="380" fill="#0b1020"/>
+  <rect width="1280" height="6" fill="url(#g)"/>
+  <g font-family="'DejaVu Sans','Helvetica Neue',Arial,sans-serif">
+    <text x="80" y="150" font-size="84" font-weight="700" fill="#ffffff">prompt<tspan fill="#22d3ee">-forge</tspan></text>
+    <text x="82" y="212" font-size="32" fill="#d5dcf5">A rough idea in. A complete prompt out.</text>
+    <text x="82" y="256" font-size="22" fill="#8b97bd">Research. Interview. Write. Check.</text>
+    <g font-size="20" font-weight="600">
+      <rect x="80" y="296" width="226" height="42" rx="21" fill="#161d38" stroke="#2d3a6b"/><text x="193" y="324" text-anchor="middle" fill="#d5dcf5">Claude Code skill</text>
+      <rect x="320" y="296" width="230" height="42" rx="21" fill="#161d38" stroke="#2d3a6b"/><text x="435" y="324" text-anchor="middle" fill="#d5dcf5">Thorough interview</text>
+      <rect x="564" y="296" width="90" height="42" rx="21" fill="#161d38" stroke="#2d3a6b"/><text x="609" y="324" text-anchor="middle" fill="#d5dcf5">MIT</text>
+    </g>
+  </g>
+  <g transform="translate(900 70)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="300" height="230" rx="16" fill="#101731" stroke="#2d3a6b" stroke-width="2"/>
+    <circle cx="46" cy="56" r="14" fill="#7c5cff"/><path d="M82 56H250" stroke="#2d3a6b" stroke-width="10"/>
+    <circle cx="46" cy="110" r="14" fill="#7c5cff"/><path d="M82 110H220" stroke="#2d3a6b" stroke-width="10"/>
+    <circle cx="46" cy="164" r="14" fill="#22d3ee"/><path d="M82 164H236" stroke="#22d3ee" stroke-width="10"/>
+    <path d="M232 196l14 14l26-30" stroke="#34d399" stroke-width="8"/>
+  </g>
+</svg>

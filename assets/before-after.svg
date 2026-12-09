@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Before and after prompt-forge">
+  <style>text{font-family:'DejaVu Sans','Helvetica Neue',Arial,sans-serif}.lab{font-size:15px;font-weight:700;letter-spacing:.12em}.t{font-size:21px;fill:#e8eefc}.m{font-size:19px;fill:#aab5da}</style>
+  <rect width="1200" height="420" rx="18" fill="#0b1020"/>
+  <rect x="30" y="30" width="555" height="360" rx="14" fill="#1c1119" stroke="#5a1f2e"/>
+  <text class="lab" x="58" y="72" fill="#ff5470">WITHOUT · a one-line prompt</text>
+  <text class="t" x="58" y="124">You: "Build me a backup script"</text>
+  <text class="m" x="58" y="172">→ agent guesses the target</text>
+  <text class="m" x="58" y="206">→ guesses schedule and retention</text>
+  <text class="m" x="58" y="240">→ skips tests and rollback</text>
+  <text class="m" x="58" y="274">→ you correct it over five rounds</text>
+  <rect x="615" y="30" width="555" height="360" rx="14" fill="#0f1f24" stroke="#1d6b5a"/>
+  <text class="lab" x="643" y="72" fill="#34d399">WITH · prompt-forge</text>
+  <text class="t" x="643" y="124">You: "/prompt-forge build me a backup script"</text>
+  <text class="m" x="643" y="172">→ reads your project first</text>
+  <text class="m" x="643" y="206">→ asks only what it cannot find out</text>
+  <text class="m" x="643" y="240">→ writes goal, steps, risks, done-criteria</text>
+  <text class="m" x="643" y="274">→ you paste one prompt into a fresh chat</text>
+  <text class="m" x="643" y="308">→ the agent gets it right first time</text>
+</svg>

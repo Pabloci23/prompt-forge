@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Four steps: research, interview, write, check">
+  <style>text{font-family:'DejaVu Sans','Helvetica Neue',Arial,sans-serif}.n{font-size:15px;font-weight:700;letter-spacing:.12em;fill:#22d3ee}.h{font-size:26px;font-weight:700;fill:#fff}.d{font-size:16px;fill:#aab5da}</style>
+  <rect width="1200" height="300" rx="18" fill="#0b1020"/>
+  <g>
+    <rect x="24" y="30" width="270" height="240" rx="14" fill="#101731" stroke="#2d3a6b"/>
+    <text class="n" x="48" y="72">STEP 1</text><text class="h" x="48" y="112">Research</text>
+    <text class="d" x="48" y="150">Reads your files and</text><text class="d" x="48" y="174">memory so it never asks</text><text class="d" x="48" y="198">what it can find out.</text>
+    <rect x="316" y="30" width="270" height="240" rx="14" fill="#101731" stroke="#2d3a6b"/>
+    <text class="n" x="340" y="72">STEP 2</text><text class="h" x="340" y="112">Interview</text>
+    <text class="d" x="340" y="150">Rounds of sharp questions</text><text class="d" x="340" y="174">with options, until goal,</text><text class="d" x="340" y="198">scope and risks are clear.</text>
+    <rect x="608" y="30" width="270" height="240" rx="14" fill="#101731" stroke="#2d3a6b"/>
+    <text class="n" x="632" y="72">STEP 3</text><text class="h" x="632" y="112">Write</text>
+    <text class="d" x="632" y="150">Context, plan, skills,</text><text class="d" x="632" y="174">deliverable, verification</text><text class="d" x="632" y="198">and open assumptions.</text>
+    <rect x="900" y="30" width="276" height="240" rx="14" fill="#0f1f24" stroke="#1d6b5a"/>
+    <text class="n" x="924" y="72" style="fill:#34d399">STEP 4</text><text class="h" x="924" y="112">Check</text>
+    <text class="d" x="924" y="150">Strips secrets, runs a</text><text class="d" x="924" y="174">quality checklist, then</text><text class="d" x="924" y="198">hands you full + short</text><text class="d" x="924" y="222">versions to paste.</text>
+  </g>
+  <g stroke="#7c5cff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M298 150h14m-6-8l8 8l-8 8"/><path d="M590 150h14m-6-8l8 8l-8 8"/><path d="M882 150h14m-6-8l8 8l-8 8"/>
+  </g>
+</svg>
